@@ -1,0 +1,6 @@
+line-length = 120
+exclude = ["refs", ".venv"]
+
+[lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
